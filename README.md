@@ -2,7 +2,7 @@
 
 A free, browser-based tool that generates a spec-compliant [`llms.txt`](https://llmstxt.org) file for any website — no signup, no server, nothing uploaded. Paste your site's `robots.txt`, `sitemap.xml`, and page source HTML, and it builds a structured, machine-readable summary designed for AI answer engines, voice assistants, and generative search tools (ChatGPT, Claude, Perplexity, and similar) to read and cite accurately.
 
-**[Live demo →](https://sara-mbl.github.io/llms-txt-generator/)**
+**[Live demo →](https://sara-mbl.github.io/llms-txt-generator/llms-tool)**
 
 ## Why llms.txt?
 
@@ -18,7 +18,7 @@ As search shifts from ten blue links to AI-generated answers, `llms.txt` gives l
 
 ## How to use
 
-1. Open the [live tool](https://sara-mbl.github.io/llms-txt-generator/).
+1. Open the [live tool](https://sara-mbl.github.io/llms-txt-generator/llms-tool).
 2. Get your site's `robots.txt` and `sitemap.xml` by visiting those URLs directly and copying the contents (the in-tool "How to get robots.txt, sitemap.xml, and page source" panel walks through this step by step).
 3. For each page you want documented, right-click → **View Page Source**, copy the HTML, and paste it into a page block along with that page's URL.
 4. Click **Generate llms.txt**, review any flagged warnings, then copy or download the file.
